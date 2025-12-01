@@ -1,0 +1,40 @@
+.class-module {
+  background: #16213e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: fit-content;
+  margin: 20px auto; 
+}
+
+.class-module h2 {
+  margin: 0 0 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.class-module p {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: white;
+}
+
+.class-module button {
+  padding: 10px 18px;
+  border: none;
+  background: #0f3460;
+  color: white;
+  font-size: 15px;
+  margin-right: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.class-module button:hover {
+  background: white;
+  color: #16213e;
+}
+
+
+

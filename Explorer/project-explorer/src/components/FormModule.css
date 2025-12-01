@@ -1,0 +1,48 @@
+.form-card {
+  background: #1a1a2e;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease;
+}
+
+.form-card h2 {
+  margin: 0 0 15px 0;
+  color: white;
+  font-size: 22px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d0d3dc;
+  outline: none;
+  font-size: 16px;
+  transition: 0.2s ease;
+  margin-bottom: 12px;
+  background: #f8f9fc;
+}
+
+.form-input:focus {
+  border-color: white;
+  box-shadow: 0 0 0 3px rgba(74, 71, 255, 0.15);
+}
+
+.form-output {
+  font-size: 17px;
+  color: white;
+  margin-top: 5px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
